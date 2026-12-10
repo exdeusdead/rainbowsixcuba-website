@@ -24,7 +24,7 @@ export default function Hero({
 
   const background = isModule
     ? `${imageBase}${heroImage}`
-    : `${imageBase}v21-hero-hq-hero.webp`;
+    : `${imageBase}hub.svg`;
 
   return (
     <section

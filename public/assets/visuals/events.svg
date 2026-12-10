@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Event stage and schedule abstract composition</title>
+  <desc id="desc">Original stage scene with a schedule rail, light beams and event markers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#09101b"/><stop offset="1" stop-color="#160f1d"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#56dded" stop-opacity=".35"/><stop offset="1" stop-color="#56dded" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#c6a66b" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <path d="M170 80h1260v120H170z" fill="#0c2030" stroke="#4bd4e5" stroke-width="4"/><path d="M250 145h300M650 145h300M1050 145h250" stroke="#eab86b" stroke-width="8" opacity=".9"/>
+  <path d="M180 210 540 760H80zM1420 210 1060 760h460zM800 210v550" fill="url(#beam)" opacity=".55"/>
+  <path d="M270 760h1060l-150 90H420z" fill="#0d1c2b" stroke="#3a7d98" stroke-width="4"/><path d="M420 850h760" stroke="#eab86b" stroke-width="5" opacity=".7"/>
+  <g fill="#11283a" stroke="#5bd9e6" stroke-width="4"><rect x="300" y="310" width="300" height="180" rx="14"/><rect x="650" y="310" width="300" height="180" rx="14"/><rect x="1000" y="310" width="300" height="180" rx="14"/></g>
+  <g fill="none" stroke="#ef5d68" stroke-width="8"><path d="M350 440h180M700 440h180M1050 440h180"/></g>
+  <g fill="#f4d28e"><circle cx="450" cy="590" r="32"/><circle cx="800" cy="590" r="32"/><circle cx="1150" cy="590" r="32"/></g>
+  <g fill="none" stroke="#eab86b" stroke-width="5"><path d="M450 535v-45M800 535v-45M1150 535v-45"/><path d="M450 622v52M800 622v52M1150 622v52"/></g>
+  <path d="M245 275v390M245 275h34M245 385h34M245 500h34M245 610h34" stroke="#5bd9e6" stroke-width="5"/><circle cx="245" cy="275" r="10" fill="#ef5d68"/><circle cx="245" cy="500" r="10" fill="#eab86b"/>
+</svg>

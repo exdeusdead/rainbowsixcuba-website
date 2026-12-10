@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Statistics board abstract composition</title>
+  <desc id="desc">Original dark data board with ranked rows, bars and a trend line.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070f1d"/><stop offset="1" stop-color="#132b45"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4ee0eb"/><stop offset="1" stop-color="#eab86b"/></linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#75c8d8" stroke-opacity=".1"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <rect x="130" y="130" width="1340" height="640" rx="22" fill="#081725" stroke="#4f96ae" stroke-width="4"/>
+  <path d="M180 250h1240M180 360h1240M180 470h1240M180 580h1240M180 690h1240" stroke="#4f96ae" stroke-opacity=".3" stroke-width="3"/>
+  <g fill="#d8edf0"><rect x="210" y="205" width="90" height="18" rx="4"/><rect x="360" y="205" width="280" height="18" rx="4"/><rect x="760" y="205" width="120" height="18" rx="4"/><rect x="1010" y="205" width="180" height="18" rx="4"/><rect x="1260" y="205" width="120" height="18" rx="4"/></g>
+  <g fill="#4ddbe6"><rect x="210" y="292" width="86" height="34" rx="7"/><rect x="210" y="402" width="118" height="34" rx="7"/><rect x="210" y="512" width="74" height="34" rx="7"/><rect x="210" y="622" width="104" height="34" rx="7"/></g>
+  <g fill="#d9e7ef"><rect x="360" y="292" width="350" height="34" rx="7"/><rect x="360" y="402" width="290" height="34" rx="7"/><rect x="360" y="512" width="410" height="34" rx="7"/><rect x="360" y="622" width="320" height="34" rx="7"/></g>
+  <g fill="#ef5d68"><rect x="760" y="292" width="260" height="34" rx="7"/><rect x="760" y="402" width="190" height="34" rx="7"/><rect x="760" y="512" width="300" height="34" rx="7"/><rect x="760" y="622" width="230" height="34" rx="7"/></g>
+  <path d="M1060 690 1120 590l70 34 70-150 74 70 64-120" fill="none" stroke="url(#line)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M1060 690h330M1060 690V360" stroke="#80c8d7" stroke-opacity=".35" stroke-width="3"/>
+  <g fill="#f2c36d"><circle cx="1120" cy="590" r="9"/><circle cx="1190" cy="624" r="9"/><circle cx="1260" cy="474" r="9"/><circle cx="1334" cy="544" r="9"/><circle cx="1398" cy="424" r="9"/></g>
+</svg>

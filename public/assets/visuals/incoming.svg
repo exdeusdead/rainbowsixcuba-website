@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Product roadmap blueprint abstract composition</title>
+  <desc id="desc">Original blueprint with layered milestones, a route and an unfinished structure.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11131a"/><stop offset=".48" stop-color="#272b3d"/><stop offset="1" stop-color="#0a1018"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#e2ba70" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <path d="M180 680 450 470h310l210-190h330" fill="none" stroke="#53d8e5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#151d2f" stroke="#e8bc70" stroke-width="5"><circle cx="180" cy="680" r="34"/><circle cx="450" cy="470" r="34"/><circle cx="760" cy="470" r="34"/><circle cx="970" cy="280" r="34"/><circle cx="1300" cy="280" r="34"/></g>
+  <g fill="#ef6970"><circle cx="450" cy="470" r="12"/><circle cx="970" cy="280" r="12"/></g>
+  <path d="M690 300h280v170H690zM735 250h190v50H735zM760 470v120M850 470v120M940 470v120" fill="#17243a" stroke="#75dce6" stroke-width="4"/>
+  <path d="M710 610h260M680 660h320M650 710h380" stroke="#e8bc70" stroke-width="5" opacity=".8"/>
+  <path d="M1140 550h220v150h-220z" fill="#0d1726" stroke="#ef6970" stroke-width="4" stroke-dasharray="14 12"/><path d="M1180 590h140M1180 630h90" stroke="#ef6970" stroke-width="6"/>
+</svg>

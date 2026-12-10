@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Broadcast control room abstract composition</title>
+  <desc id="desc">Original geometric scene with a central operations wall, screens and team silhouettes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070c16"/><stop offset=".55" stop-color="#102238"/><stop offset="1" stop-color="#05070d"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#47e1ed"/><stop offset="1" stop-color="#2872ad"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1b3247" stop-opacity=".7"/><stop offset="1" stop-color="#05070d"/></linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#6fb9d5" stroke-opacity=".1"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <path d="M0 720 360 530h880l360 190v180H0Z" fill="url(#floor)"/>
+  <path d="M160 710 420 555h760l260 155" fill="none" stroke="#4d91ad" stroke-opacity=".35" stroke-width="3"/>
+  <g fill="#091522" stroke="#3a7190" stroke-width="3">
+    <path d="M190 160h1220v390H190z"/>
+    <path d="M300 220h330v220H300zM670 220h260v220H670zM970 220h330v220H970z" fill="#0d2031"/>
+    <path d="M350 270h230v6H350zm0 45h180v6H350zm0 45h205v6H350zM735 270h130v6H735zm0 45h190v6H735zm0 45h140v6H735zM1020 270h220v6h-220zm0 45h180v6h-180zm0 45h205v6h-205z" fill="#4cdded" stroke="none" opacity=".7"/>
+    <path d="M725 385h160v35H725z" fill="#eeb75e" stroke="none" opacity=".9"/>
+  </g>
+  <g stroke="url(#cyan)" fill="none" filter="url(#glow)" opacity=".85">
+    <path d="M370 400c50-80 105-80 150 0m-150 0c50-40 105-40 150 0M1030 400c50-80 105-80 150 0m-150 0c50-40 105-40 150 0" stroke-width="4"/>
+    <circle cx="800" cy="300" r="42" stroke-width="3"/><path d="M800 258v84m-42-42h84" stroke-width="3"/>
+  </g>
+  <g fill="#0a111b" stroke="#b5cad4" stroke-opacity=".7" stroke-width="3">
+    <path d="M410 830v-190c0-34 28-62 62-62s62 28 62 62v190z"/><path d="M710 830V600c0-44 36-80 80-80s80 36 80 80v230z"/><path d="M1080 830V640c0-34 28-62 62-62s62 28 62 62v190z"/>
+    <circle cx="472" cy="555" r="34"/><circle cx="790" cy="493" r="42"/><circle cx="1142" cy="605" r="34"/>
+  </g>
+  <g fill="#ef5d68"><circle cx="230" cy="680" r="7"/><circle cx="1370" cy="680" r="7"/></g>
+  <g stroke="#eab86b" stroke-width="4" opacity=".8"><path d="M230 680h120M1250 680h120"/><path d="M800 420v70"/></g>
+</svg>

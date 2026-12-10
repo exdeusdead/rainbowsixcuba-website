@@ -13,7 +13,7 @@ function Logo({ onHome }) {
     <button className="brand" onClick={onHome}>
       <img
         className="brand-logo"
-        src={assetPath("/logo/r6cuba-shield.webp")}
+        src={assetPath("/visuals/r6cuba-shield.svg")}
         alt="Rainbow Six CUBA"
       />
 
@@ -82,7 +82,12 @@ export default function Header({
         {open ? <X /> : <Menu />}
       </button>
 
-      <nav id="site-navigation" ref={navRef} className={open ? "open" : ""}>
+      <nav
+        id="site-navigation"
+        ref={navRef}
+        className={open ? "open" : ""}
+        aria-label={lang === "es" ? "Navegación principal" : "Primary navigation"}
+      >
         {navIds.map((id, index) => (
           <button
             key={id}

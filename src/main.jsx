@@ -16,7 +16,7 @@ import { LANGUAGES, assetPath, siteRelativePath, withLang } from './i18n';
 
 const LANG_KEY = SITE_CONFIG.languageStorageKey || 'r6cuba-language';
 const SECTION_KEY = 'r6cuba-active-section';
-const IM = assetPath('/backgrounds/');
+const IM = assetPath('/visuals/');
 const DATA = {
   es: {
     nav: ['Inicio','Comunidad','Eventos','Competitivo','Estadísticas','Coaching','Alianzas','Colaboradores','En Progreso'], rail: { stats: 'Estadísticas', events: 'Eventos', social: 'Social' },
@@ -166,12 +166,12 @@ const LEGAL_PAGES = {
 };
 
 const MODULES = [
-  ['community', Users, 'red', 'v21-community-card.webp', 'v21-community-hero.webp'], ['events', CalendarDays, 'red', 'v21-events-card.webp', 'v21-events-hero.webp'],
-  ['competitive', Swords, 'gold', 'v21-competitive-card.webp', 'v21-competitive-hero.webp'], ['statistics', BarChart3, 'blue', 'v21-statistics-card.webp', 'v21-statistics-hero.webp'],
-  ['coaches', GraduationCap, 'purple', 'v21-coaches-card.webp', 'v21-coaches-hero.webp'], ['partners', BadgeCheck, 'green', 'v21-partners-card.webp', 'v21-partners-hero.webp'],
-  ['collaborators', HeartHandshake, 'red', 'v21-collaborators-card.webp', 'v21-collaborators-hero.webp'], ['incoming', PackageOpen, 'orange', 'v21-incoming-card.webp', 'v21-incoming-hero.webp']
+  ['community', Users, 'red', 'community.svg', 'community.svg'], ['events', CalendarDays, 'red', 'events.svg', 'events.svg'],
+  ['competitive', Swords, 'gold', 'competitive.svg', 'competitive.svg'], ['statistics', BarChart3, 'blue', 'statistics.svg', 'statistics.svg'],
+  ['coaches', GraduationCap, 'purple', 'coaches.svg', 'coaches.svg'], ['partners', BadgeCheck, 'green', 'partners.svg', 'partners.svg'],
+  ['collaborators', HeartHandshake, 'red', 'collaborators.svg', 'collaborators.svg'], ['incoming', PackageOpen, 'orange', 'incoming.svg', 'incoming.svg']
 ];
-const COMPANION_MODULE = ['companion', Puzzle, 'purple', 'v19-companion-card.webp', 'v19-companion-hero.webp'];
+const COMPANION_MODULE = ['companion', Puzzle, 'purple', 'statistics.svg', 'statistics.svg'];
 const MODULE_MAP = Object.fromEntries([...MODULES, COMPANION_MODULE].map(m=>[m[0],m]));
 
 DATA.es.modules.companion[0] = 'Extensión Companion';
@@ -249,7 +249,7 @@ DATA.en.stats.companionRoute = {
   homeLink: 'Back to hub'
 };
 
-const RAINBOW_FAVICON_PATH = assetPath('/logo/r6cuba-shield.webp');
+const RAINBOW_FAVICON_PATH = assetPath('/visuals/r6cuba-shield.svg');
 let faviconSyncing = false;
 
 function ensureBrandFavicon() {

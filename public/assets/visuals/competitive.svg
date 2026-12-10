@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Competitive bracket abstract composition</title>
+  <desc id="desc">Original bracket geometry leading through rounds to a central final.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a0c18"/><stop offset=".58" stop-color="#18213b"/><stop offset="1" stop-color="#100d18"/></linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#6a83ca" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <g fill="#0d192b" stroke="#76a9db" stroke-width="4"><rect x="130" y="170" width="220" height="80" rx="12"/><rect x="130" y="350" width="220" height="80" rx="12"/><rect x="130" y="530" width="220" height="80" rx="12"/><rect x="130" y="710" width="220" height="80" rx="12"/><rect x="1250" y="260" width="220" height="80" rx="12"/><rect x="1250" y="560" width="220" height="80" rx="12"/><rect x="690" y="380" width="220" height="140" rx="18" fill="#172e43" stroke="#efc06d"/></g>
+  <g fill="none" stroke="#56d6e7" stroke-width="7"><path d="M350 210h180v180h160M350 390h180M350 570h180v-50h160M350 750h180v-230h160"/><path d="M910 450h160v-150h180M910 450h160v150h180"/></g>
+  <g fill="#ef5d68"><circle cx="530" cy="390" r="10"/><circle cx="530" cy="520" r="10"/><circle cx="1070" cy="300" r="10"/><circle cx="1070" cy="600" r="10"/></g>
+  <path d="M760 405v90M715 450h170" stroke="#f4d18a" stroke-width="10" stroke-linecap="round"/><circle cx="800" cy="450" r="112" fill="none" stroke="#efc06d" stroke-opacity=".22" stroke-width="3" stroke-dasharray="10 18"/>
+  <path d="M80 110h1440M80 820h1440" stroke="#ef5d68" stroke-width="3" opacity=".7"/>
+</svg>

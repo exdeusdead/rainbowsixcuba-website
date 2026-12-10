@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Coaching playbook abstract composition</title>
+  <desc id="desc">Original tactical board with routes, decision nodes and a central review surface.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100c1b"/><stop offset=".55" stop-color="#202044"/><stop offset="1" stop-color="#0a101b"/></linearGradient>
+    <pattern id="grid" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M70 0H0V70" fill="none" stroke="#b19ee1" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <rect x="250" y="130" width="1100" height="640" rx="20" fill="#121a2b" stroke="#9d90d0" stroke-width="4"/>
+  <path d="M320 270h960M320 430h960M320 590h960" stroke="#a9a0cf" stroke-opacity=".24" stroke-width="3"/>
+  <g fill="none" stroke="#e5b96b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M360 230v220h230l170 120h430v-170"/><path d="M360 520v80h290l180-180h440"/><path d="M690 230v90h220l130 110"/></g>
+  <g fill="#101d32" stroke="#55d8e6" stroke-width="5"><circle cx="360" cy="230" r="26"/><circle cx="590" cy="450" r="26"/><circle cx="760" cy="570" r="26"/><circle cx="1190" cy="400" r="26"/><circle cx="650" cy="600" r="26"/><circle cx="1130" cy="530" r="26"/><circle cx="690" cy="320" r="26"/></g>
+  <g fill="#ef5d68"><path d="m590 450 34-11-20 30z"/><path d="m1190 400 34-11-20 30z"/><path d="m1130 530 34-11-20 30z"/></g>
+  <path d="M870 160v-45M820 138h100" stroke="#eab86b" stroke-width="8" stroke-linecap="round"/><circle cx="870" cy="138" r="70" fill="none" stroke="#eab86b" stroke-opacity=".3" stroke-width="3" stroke-dasharray="8 14"/>
+</svg>

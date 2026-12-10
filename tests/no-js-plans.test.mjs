@@ -40,3 +40,16 @@ test("Spanish and English package shells preserve language, prices and destinati
   for (const href of ["./index-en.html", "./companion-en.html", "./events-en.html"]) assert.match(en, new RegExp(href.replace(/[.?]/g, "\\$&")));
   assert.equal((en.match(/Request a quote/g) ?? []).length, 3);
 });
+
+test("both static package shells separate product pricing from CGC build pricing", async () => {
+  const es = await readFile(new URL("../public/plans.html", import.meta.url), "utf8");
+  const en = await readFile(new URL("../public/plans-en.html", import.meta.url), "utf8");
+  for (const [html, language, sample] of [[es, "es", "./events.html?lang=es"], [en, "en", "./events-en.html"]]) {
+    assert.match(html, /CONSTRUCCIÓN CGC|CGC website \+ scoped app implementation|CGC BUILD/i, language);
+    for (const price of ["US$3,200", "US$6,800", "US$12,900"]) assert.match(html, new RegExp(price.replace("$", "\\$")), language);
+    assert.match(html, new RegExp(sample.replace(/[.?]/g, "\\$&")), language);
+    for (const policy of ["privacy", "cookies", "terms", "accessibility"]) {
+      assert.match(html, new RegExp(`${policy}(?:-en)?\\.html#${language}`), `${language} ${policy}`);
+    }
+  }
+});
