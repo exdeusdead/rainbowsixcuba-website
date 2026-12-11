@@ -19,3 +19,4 @@ assert.match(css, /footer p\s*\{[\s\S]*?overflow-wrap:\s*anywhere/);
 assert.match(css, /@media\s*\(max-width:\s*640px\)/);
 
 console.log('companion-mobile-test: PASS');
+

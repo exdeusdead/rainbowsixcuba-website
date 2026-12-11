@@ -55,3 +55,4 @@ El precio aumenta porque el producto pasa de presentación y conversión a coord
 
 El website actual contiene módulos beta y flujos que deben seguir conectándose a servicios reales. Una pantalla convincente no equivale a una API operativa, un sistema de torneo o una autorización de Ubisoft. La revisión de CGC debe distinguir siempre entre superficie publicada, integración funcional y roadmap.
 
+

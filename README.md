@@ -57,3 +57,4 @@ The historical package amounts in [the internal brief](docs/CGC-COMMERCIAL-BRIEF
 - Cards reuse the same coherent scene as the hero, while HTML supplies the localized title and description.
 - Renames Coaches Verificados to Coaching, Partners Verificados to Alianzas, and Próximamente to En Progreso.
 - Companion remains inside Statistics, not as a main home module.
+

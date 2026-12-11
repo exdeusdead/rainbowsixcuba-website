@@ -134,3 +134,4 @@ window.R6C_PLAYERS=[
   }
   document.addEventListener('DOMContentLoaded',render);
 })();
+

@@ -61,3 +61,4 @@ test("active SVG visual files and provenance record exist", async () => {
   assert.match(provenance, /no third-party photographs/i);
   assert.match(provenance, /permission or license/i);
 });
+

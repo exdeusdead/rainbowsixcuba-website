@@ -29,3 +29,4 @@ intended use, localization needs, alt text, crop behavior and fallback. If
 those facts are unknown, use an original vector/HTML composition or leave the
 surface without the image. A polished image is not evidence of permission,
 and a plausible-looking AI image is not acceptable product provenance.
+

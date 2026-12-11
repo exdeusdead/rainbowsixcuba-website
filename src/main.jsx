@@ -429,3 +429,4 @@ const RootComponent =
         : App;
 
 createRoot(document.getElementById('root')).render(<RootComponent/>);
+

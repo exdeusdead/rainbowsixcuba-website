@@ -7,3 +7,4 @@ export default function AuthStatus({ lang: propLang }) {
   return <span className="auth-status" role="status" aria-label={t.loginUnavailable}>{t.loginUnavailable}</span>;
 }
 
+
