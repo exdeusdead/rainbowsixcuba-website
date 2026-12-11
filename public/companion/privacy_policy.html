@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../../policy-shell.css" />
+    <link rel="stylesheet" href="../policy-shell.css" />
     <title>Rainbow Six CUBA Companion · Privacy</title>
   </head>
   <body>
@@ -22,8 +22,8 @@
         <article class="policy-card" id="en" lang="en"><h2>Blocked status</h2><p>Companion is a beta/demo. It does not request passwords or payments, does not authorize automatic synchronization and must not receive names, email addresses, real IDs or other personal information.</p></article>
         <article class="policy-card" lang="en"><h2>Data and support</h2><p>Controlled search and sample profiles are not a production register. Discord is community-only and is not an operational channel for privacy, access, deletion or guaranteed support.</p></article>
       </section>
-      <nav class="policy-links" aria-label="Product policies"><a href="../../privacy.html?lang=es#es">Product privacy</a><a href="../../cookies.html?lang=es#es">Cookies &amp; storage</a><a href="../../terms.html?lang=es#es">Terms &amp; demo limits</a><a href="./support.html?lang=es#es">Support</a></nav>
-      <p class="policy-return"><a id="continue" href="../../?section=companion&amp;aux=privacy&amp;lang=es">Continue to Companion / Continuar</a></p>
+      <nav class="policy-links" aria-label="Product policies"><a href="../privacy.html?lang=es#es">Product privacy</a><a href="../cookies.html?lang=es#es">Cookies &amp; storage</a><a href="../terms.html?lang=es#es">Terms &amp; demo limits</a><a href="./support.html?lang=es#es">Support</a></nav>
+      <p class="policy-return"><a id="continue" href="../?section=companion&amp;aux=privacy&amp;lang=es">Continue to Companion / Continuar</a></p>
     </main>
     <script>
       (() => {
@@ -32,7 +32,7 @@
         params.set("section", "companion");
         params.set("aux", "privacy");
         params.set("lang", lang);
-        const target = new URL("../../", location.href);
+        const target = new URL("../", location.href);
         target.search = params.toString();
         document.querySelector("#continue").href = target.href;
         location.replace(target.href);
