@@ -30,6 +30,6 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - run: npm run build
       - run: npm run test:offline
       - run: node --test tests/no-js-index.test.mjs tests/no-js-plans.test.mjs tests/visual-provenance.test.mjs
-      - run: npm run build
