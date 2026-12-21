@@ -33,7 +33,7 @@ export default function Hero({
       <img
         className="hero-bg"
         src={background}
-        alt="Rainbow Six CUBA"
+        alt="" aria-hidden="true"
       />
 
       <div className="hero-mask" />
