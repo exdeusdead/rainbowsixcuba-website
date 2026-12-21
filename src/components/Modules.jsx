@@ -18,7 +18,7 @@ function ModuleCard({
     >
       <img
         src={`${imageBase}${cardImage}`}
-        alt={title}
+        alt="" aria-hidden="true"
         loading="lazy"
       />
 

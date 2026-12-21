@@ -1,0 +1,35 @@
+name: Rainbow Six CUBA source validation
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - src/**
+      - public/**
+      - tests/**
+      - scripts/**
+      - package.json
+      - package-lock.json
+      - .github/workflows/r6-cuba-review.yml
+permissions:
+  contents: read
+concurrency:
+  group: r6-cuba-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npm run test:offline
+      - run: node --test tests/no-js-index.test.mjs tests/no-js-plans.test.mjs tests/visual-provenance.test.mjs
