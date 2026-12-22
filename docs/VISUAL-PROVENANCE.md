@@ -1,32 +1,15 @@
 # Rainbow Six CUBA · visual provenance
 
-## Active visual layer
+## Restored visual set
 
-The current hub and legacy module routes use the original SVG compositions in
-`public/assets/visuals/`. They were authored for this project as code-native
-vector scenes: no third-party photographs, screenshots, game renders, logos,
-copied snippets or generative raster images are used by the active visual
-layer. The text that visitors read remains HTML/React content so that Spanish
-and English can stay truthful and accessible.
+The restored website uses the existing project images in `public/assets/backgrounds/`: the V21 home hero and the V21 module card/hero pairs. The Companion module uses its historical V19 pair. The restored code references these files for the home hero, module cards and active-module hero.
 
-The shield is an original community mark. It is not the Ubisoft/Rainbow Six
-logo. The product name and game references remain descriptive fan-community
-references, not a claim of affiliation, authorization or endorsement.
+The files are present in project history. Commit `7af329f` is titled “V21 - Approved hero assets and module naming update,” and commit `f033ec3` uses that set in the previous website source. The owner requested restoration of this historical website version and its images. This records owner approval to restore the existing project files; it is not an independent verification of each image creator or third-party license. The source history does not document those details. Do not describe these images as official Ubisoft assets or add unrelated game imagery. Keep the site's non-affiliation notice visible.
 
-## Retained historical assets
+## Community mark and game references
 
-The repository still contains older raster explorations under
-`public/assets/backgrounds/` and the former raster shield under
-`public/assets/logo/`. They are retained for historical rollback and are not
-referenced by the active hub, module cards, module heroes or legacy module
-route map. Do not reintroduce them into a public surface until their source,
-permission and visual quality are recorded.
+The site is a Rainbow Six CUBA community website. Its product name and game references do not imply affiliation with, authorization by, or endorsement from Ubisoft or Tom Clancy's Rainbow Six Siege. The source history does not establish the creator or external rights for every retained historical visual asset.
 
-## Review gate
+## Future asset review
 
-Before adding an image, record its creator/source, permission or license,
-intended use, localization needs, alt text, crop behavior and fallback. If
-those facts are unknown, use an original vector/HTML composition or leave the
-surface without the image. A polished image is not evidence of permission,
-and a plausible-looking AI image is not acceptable product provenance.
-
+Before adding or repurposing an asset, record its creator/source, permission or license, intended use, attribution, localization, alt text, crop behavior and fallback. Preserve faithful crops and avoid baking functional labels into images. If those details are unknown, do not represent the image as official game art or use it in a new context.

@@ -5,8 +5,9 @@ const css = fs.readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8
 const source = fs.readFileSync(new URL('../src/main.jsx', import.meta.url), 'utf8');
 
 const companionModule = source.match(/const COMPANION_MODULE\s*=\s*\[([^;]+)\];/s)?.[1] ?? '';
-assert.match(companionModule, /statistics\.svg/);
-assert.doesNotMatch(companionModule, /v19-companion|backgrounds|webp/i);
+assert.match(companionModule, /v19-companion-card\.webp/);
+assert.match(companionModule, /v19-companion-hero\.webp/);
+assert.doesNotMatch(companionModule, /statistics/i);
 
 assert.match(css, /\.companionRouteGrid\s*\{[\s\S]*?min-width:\s*0/);
 assert.match(css, /\.companionSearch div\s*\{[\s\S]*?flex-wrap:\s*wrap/);
@@ -19,4 +20,3 @@ assert.match(css, /footer p\s*\{[\s\S]*?overflow-wrap:\s*anywhere/);
 assert.match(css, /@media\s*\(max-width:\s*640px\)/);
 
 console.log('companion-mobile-test: PASS');
-

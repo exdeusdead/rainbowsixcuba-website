@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/prune-unused-background-assets.mjs",
     "preview": "vite preview",
     "test:offline": "node --experimental-vm-modules --test --test-reporter=tap tests/api-config-offline.test.mjs tests/auth-callback-security.test.mjs && node scripts/type-scale-test.mjs && node scripts/companion-mobile-test.mjs && node scripts/static-policy-language-test.mjs"
   },
