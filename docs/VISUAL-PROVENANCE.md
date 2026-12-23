@@ -13,3 +13,8 @@ The site is a Rainbow Six CUBA community website. Its product name and game refe
 ## Future asset review
 
 Before adding or repurposing an asset, record its creator/source, permission or license, intended use, attribution, localization, alt text, crop behavior and fallback. Preserve faithful crops and avoid baking functional labels into images. If those details are unknown, do not represent the image as official game art or use it in a new context.
+
+## Current home hero behavior
+
+The home hero component uses `v21-hero-hq-hero.webp`, and `index.html` preloads that same file so the browser does not fetch the unrelated V08 composite first. The hero image is decorative; the localized page heading and copy provide the community name and context. This change does not verify the image's authorship, license or official status.
+

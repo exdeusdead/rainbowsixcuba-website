@@ -1,7 +1,9 @@
 # Rainbow Six CUBA Website
 
-V21 restores the V16 functional layout and uses an original, text-free SVG
-visual layer so module imagery stays coherent, localizable and provenance-safe.
+V21 restores the V16 functional layout and uses a historical set of raster
+WebP images for the home and module views. Their presence in project history
+documents restoration only; image authorship and external license status have
+not been independently verified. Do not describe them as official Ubisoft art.
 
 The bilingual product views at `/plans.html` show Hub, Companion and Season. The implementation is quote-only. Spanish and English are included in the base scope; additional languages are quoted separately.
 
@@ -32,13 +34,13 @@ public/assets/backgrounds/vXX-section-hero.webp
 public/assets/backgrounds/vXX-section-card.webp
 ```
 
-The hero is the master image. The card is the same visual composition resized/cropped for the module button.
+The hero is the master image. The card is the same visual composition resized/cropped for the module button. The current V21/V19 files are historical raster assets; check [the visual provenance record](docs/VISUAL-PROVENANCE.md) before reusing or adding imagery.
 
 Never reuse a low-resolution card image as a hero background. The active hub
-uses the original compositions documented in
+uses the historical compositions documented in
 [the visual provenance record](docs/VISUAL-PROVENANCE.md). Text belongs in the
-HTML/React layer, not baked into an image, and unknown third-party or
-AI-generated raster assets must not be promoted to the public surface.
+HTML/React layer, not baked into an image. Do not add imagery with unknown
+source or usage rights, or present existing project images as official game art.
 
 ## Deploy
 
@@ -53,8 +55,9 @@ Cloudflare Pages:
 The historical package amounts in [the internal brief](docs/CGC-COMMERCIAL-BRIEF.md) are unpublished planning references. The [market assumptions](docs/market-assumptions.md) record scope ranges and dependencies for a future quote. Neither document sets an approved price for building the product or for community access, memberships or events.
 
 ## V21
-- Uses original vector scenes for each main module.
+- Uses historical raster WebP scenes for each main module; authorship and external rights are not independently verified.
 - Cards reuse the same coherent scene as the hero, while HTML supplies the localized title and description.
 - Renames Coaches Verificados to Coaching, Partners Verificados to Alianzas, and Próximamente to En Progreso.
 - Companion remains inside Statistics, not as a main home module.
+
 
