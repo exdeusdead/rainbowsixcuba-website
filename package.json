@@ -7,14 +7,14 @@
     "dev": "vite",
     "build": "vite build && node scripts/prune-unused-background-assets.mjs",
     "preview": "vite preview",
-    "test:offline": "node --experimental-vm-modules --test --test-reporter=tap tests/api-config-offline.test.mjs tests/auth-callback-security.test.mjs && node scripts/type-scale-test.mjs && node scripts/companion-mobile-test.mjs && node scripts/static-policy-language-test.mjs"
+    "test:offline": "npm run build && node scripts/security-headers-test.mjs && node --experimental-vm-modules --test --test-reporter=tap tests/api-config-offline.test.mjs tests/auth-callback-security.test.mjs && node scripts/type-scale-test.mjs && node scripts/companion-mobile-test.mjs && node scripts/static-policy-language-test.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^5.4.11",
+    "lucide-react": "^0.468.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "lucide-react": "^0.468.0"
-  },
-  "devDependencies": {}
+    "vite": "6.4.6"
+  }
 }
+
