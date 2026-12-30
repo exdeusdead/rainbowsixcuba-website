@@ -20,11 +20,11 @@ import { getMyStats } from "../../services/myStatsService";
 import {
   MAP_ROWS,
   OPERATOR_ROWS,
-  PLAYERS,
   SEASON_ROWS
 } from "./data/placeholders";
 
 import { formatValue as fmt } from "./utils/format.jsx";
+import { emptyScoreRowsCopy, scoreCountCopy } from "./utils/apiStateCopy.js";
 import { withLang } from "../../i18n";
 
 import CompanionPanel from "./CompanionPanel.jsx";
@@ -50,15 +50,20 @@ export default function StatisticsPanel({ t, lang }) {
   const [team, setTeam] = useState("");
   const [limit, setLimit] = useState(10);
   const [cgpPlayers, setCgpPlayers] = useState([]);
+  const [apiStatus, setApiStatus] = useState("checking");
   const [myStats, setMyStats] = useState(null);
 
   useEffect(() => {
     getCgpStatsPreview()
       .then((data) => {
-        setCgpPlayers(data.players.players || []);
+        const players = data?.players?.players;
+        if (!Array.isArray(players)) throw new Error("Statistics response was invalid");
+        setCgpPlayers(players);
+        setApiStatus("ready");
       })
       .catch(() => {
         setCgpPlayers([]);
+        setApiStatus("unavailable");
       });
 
     getMyStats()
@@ -70,9 +75,12 @@ export default function StatisticsPanel({ t, lang }) {
       });
   }, []);
 
-  const displayPlayers = cgpPlayers.length
-    ? cgpPlayers
-    : PLAYERS;
+  const displayPlayers = cgpPlayers;
+  const apiStatusText = apiStatus === "ready"
+    ? s.apiConnected
+    : apiStatus === "checking"
+      ? s.apiChecking
+      : s.apiUnavailable;
 
   const ranks = [
     ...new Set(displayPlayers.map((player) => player.rank))
@@ -166,7 +174,7 @@ export default function StatisticsPanel({ t, lang }) {
                       : index === 1
                       ? s.summaryValues[1]
                         : index === 2
-                        ? s.summaryValues[2]
+                        ? apiStatusText
                         : s.summaryValues[3]
                   }
                 </strong>
@@ -284,9 +292,13 @@ export default function StatisticsPanel({ t, lang }) {
           {tab === "score" && (
             <>
               <div className="scoreCount">
-                {s.showing} {rows.length} {s.of}{" "}
-                {displayPlayers.length} {s.players}
+                {scoreCountCopy(apiStatus, rows.length, displayPlayers.length, s)}
               </div>
+              {apiStatus === "unavailable" && (
+                <p className="apiStatusNotice" role="status" aria-live="polite">
+                  {s.apiUnavailableCopy}
+                </p>
+              )}
 
               <div className="tableWrap">
                 <table className="scoreTable">
@@ -361,7 +373,7 @@ export default function StatisticsPanel({ t, lang }) {
                     ) : (
                       <tr>
                         <td colSpan="10">
-                          {s.noData}
+                          {emptyScoreRowsCopy(apiStatus, s)}
                         </td>
                       </tr>
                     )}

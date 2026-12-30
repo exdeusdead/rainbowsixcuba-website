@@ -11,7 +11,8 @@ const WEB = "https://r6cuba.coregamingcorporation.com";
 const modulePaths = new Set([
   "src/config/apiConfig.js", "src/config/siteConfig.js", "src/api/cgpClient.js",
   "src/auth/cgpAuth.js", "src/services/statisticsService.js",
-  "src/services/r6MembershipService.js", "src/services/myStatsService.js"
+  "src/services/r6MembershipService.js", "src/services/myStatsService.js",
+  "src/features/statistics/utils/apiStateCopy.js"
 ]);
 const readSource = relative => fs.readFileSync(path.join(root, relative), "utf8");
 
@@ -76,6 +77,30 @@ function createHarness({ env = {}, origin = WEB, token = "synthetic-token", resp
   const requests = () => JSON.parse(vm.runInContext("JSON.stringify(__requests)", context));
   return { context, load, requests };
 }
+
+test("statistics distinguish an unavailable API from a valid empty result", async () => {
+  const helpers = (await import("../src/features/statistics/utils/apiStateCopy.js"));
+  const copy = {
+    apiChecking: "Checking statistics…",
+    apiUnavailable: "Statistics unavailable",
+    apiCheckingCopy: "Checking for current statistics.",
+    apiUnavailableCopy: "The statistics API did not respond. Current data is unavailable.",
+    showing: "Showing", of: "of", players: "profiles", noData: "No profiles match these filters."
+  };
+  assert.equal(helpers.scoreCountCopy("checking", 0, 0, copy), "Checking statistics…");
+  assert.equal(helpers.scoreCountCopy("unavailable", 0, 0, copy), "Statistics unavailable");
+  assert.equal(helpers.emptyScoreRowsCopy("checking", copy), "Checking for current statistics.");
+  assert.equal(helpers.emptyScoreRowsCopy("unavailable", copy), copy.apiUnavailableCopy);
+  assert.equal(helpers.scoreCountCopy("ready", 0, 0, copy), "Showing 0 of 0 profiles");
+  assert.equal(helpers.emptyScoreRowsCopy("ready", copy), copy.noData);
+});
+
+test("statistics service rejects a non-success HTTP response instead of reporting an empty dataset", async () => {
+  const harness = createHarness({ responses: { [API + "/api/public/players"]: { ok: false, status: 521 } } });
+  const service = (await harness.load("src/services/statisticsService.js")).namespace;
+  await assert.rejects(service.getCgpStatsPreview(), /Statistics API unavailable/);
+  assert.deepEqual(harness.requests().map(item => item.url), [API + "/api/public/players"]);
+});
 
 const clone = value => JSON.parse(JSON.stringify(value));
 const response = body => ({ body });
