@@ -30,11 +30,7 @@ export async function getCgpStatsPreview() {
   );
 
   if (!res.ok) {
-    return {
-      players: {
-        players: []
-      }
-    };
+    throw new Error("Statistics API unavailable");
   }
 
   const data = await res.json();
