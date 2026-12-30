@@ -23,7 +23,7 @@ The bilingual product views at `/plans.html` show Hub, Companion and Season. The
   - Partners
   - Collaborators
   - Incoming
-- No `package-lock.json`, `dist`, or `node_modules` included.
+- `dist` and `node_modules` are generated; the tracked `package-lock.json` pins the build dependency tree.
 
 ## Asset Standard
 
@@ -46,7 +46,7 @@ source or usage rights, or present existing project images as official game art.
 
 Cloudflare Pages:
 
-- Build command: `npm install && npm run build`
+- Build command: `npm ci && npm run build`
 - Output directory: `dist`
 - Recommended Node: 20+
 
@@ -59,5 +59,6 @@ The historical package amounts in [the internal brief](docs/CGC-COMMERCIAL-BRIEF
 - Cards reuse the same coherent scene as the hero, while HTML supplies the localized title and description.
 - Renames Coaches Verificados to Coaching, Partners Verificados to Alianzas, and Próximamente to En Progreso.
 - Companion remains inside Statistics, not as a main home module.
+
 
 
